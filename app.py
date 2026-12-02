@@ -252,4 +252,3 @@ HTML_TEMPLATE = """
                       .setPopupContent(`Cattle: ${latest.cattle_id} (${latest.status} - ${latest.distance}m)`)
                       .openPopup();
                 document.getElementById('herdStat').innerText = `${latest.cattle_id} (Kitui Zone A)`;
-
